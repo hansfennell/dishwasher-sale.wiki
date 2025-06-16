@@ -18,7 +18,7 @@ Buying during a sale often means you can afford models with premium functions. T
 
 Many of the newer dishwasher models available during sales are designed with sustainability in mind. They consume less water and energy compared to older units, which can lead to noticeable savings on your utility bills. Choosing an energy-efficient model during a sale means you’re not only saving upfront but also cutting costs every month through reduced consumption.
 
-Opportunity to Upgrade or Replace
+## Opportunity to Upgrade or Replace
 
 If your current dishwasher is outdated or underperforming, a sale is a great time to consider an upgrade. Even if your old model still works, newer dishwashers offer better sanitization, quieter operation, and faster cycles. Upgrading during a sale makes it easier to move to a model that better suits your household or business needs.
 
