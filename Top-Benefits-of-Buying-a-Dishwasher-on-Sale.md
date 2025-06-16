@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/fc290028-c6f4-453a-9b31-ca4ee1542d1e)
+![image](https://github.com/user-attachments/assets/bb3b9f92-ec9b-4ac0-9383-453f6dbfab0b)
 
 Modern life calls for convenience, and one appliance that delivers it in spades is the dishwasher. Whether you're a homeowner or a business owner, having a reliable dishwasher can save you valuable time, energy, and resources. But buying a dishwasher doesn't have to break the bank. A [dishwasher sale](https://www.fedproducts.co.nz/catering-equipment/commercial-dishwashers) is the perfect opportunity to invest in high-quality equipment at a fraction of the regular price. When you know what to look for and when to shop, you can enjoy premium features without overspending.
 
@@ -10,7 +10,7 @@ One of the most obvious advantages of buying a dishwasher on sale is cost saving
 
 Retailers often hold dishwasher sales during specific times of the year, such as end-of-financial-year clearances, holiday promotions, or during new model rollouts. Shopping strategically during these periods means you have access to a wide range of choices, many of which come with added incentives like free delivery or installation discounts. Timing your purchase can significantly enhance the overall value you receive.
 
-More Bang for Your Buck
+## More Bang for Your Buck
 
 Buying during a sale often means you can afford models with premium functions. Think stainless steel interiors, sensor wash settings, or app connectivity features that enhance the dishwashing experience and provide long-term benefits. Since dishwashers are appliances you'll use frequently, investing in better technology can pay off in both performance and satisfaction. A sale gives you the wiggle room to aim higher without stretching your budget too thin.
 
